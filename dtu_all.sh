@@ -1,6 +1,6 @@
 #!/bin/bash
 
-./dtu_sparse_depth.sh /mnt/Drive2/Colmap/DTU scan024
+./dtu_sparse_depth.sh /mnt/Drive2/DTU scan024
 ./dtu_sparse_depth.sh /mnt/Drive2/Colmap/DTU scan037
 ./dtu_sparse_depth.sh /mnt/Drive2/Colmap/DTU scan040
 ./dtu_sparse_depth.sh /mnt/Drive2/Colmap/DTU scan055
